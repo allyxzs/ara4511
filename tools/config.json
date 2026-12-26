@@ -1,0 +1,33 @@
+{
+ "n": 4511,
+ "name": "Cards & Decks Organizer",
+ "function": "cards & decks organizer with cards, collections, records and shared responsibilities",
+ "palette": "#58a6ff",
+ "layout": "orbit",
+ "port": 45110,
+ "defaults": [
+  20.0,
+  5.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  15.0,
+  1.88,
+  20.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (card sessions)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"28\" y=\"34\" width=\"52\" height=\"72\" rx=\"8\" transform=\"rotate(-12 54 70)\" fill=\"none\" stroke=\"#58a6ff\" stroke-width=\"6\"/><rect x=\"46\" y=\"20\" width=\"52\" height=\"72\" rx=\"8\" transform=\"rotate(10 72 56)\" fill=\"#58a6ff\" opacity=\".28\" stroke=\"#58a6ff\" stroke-width=\"6\"/><path d=\"M72 38 l6 12 13 2 -9 9 2 13 -12 -6 -12 6 2 -13 -9 -9 13 -2 Z\" fill=\"#58a6ff\"/></svg>"
+}
